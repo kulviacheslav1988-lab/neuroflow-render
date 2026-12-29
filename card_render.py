@@ -12,7 +12,7 @@ import os, sys, io, json, shutil, subprocess, tempfile, time, html, uuid
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[2]                        # ...\claude-memory-2026-12-11
+ROOT = (HERE.parents[2] if len(HERE.parents) > 2 else HERE)                        # ...\claude-memory-2026-12-11
 PERSONA_DIR = (HERE / "persona") if (HERE / "persona").exists() else ROOT / "projects" / "Neuroflow AI" / "assets" / "persona"
 POSES_DIR = PERSONA_DIR / "poses"
 FONT_DIR = HERE / "fonts"
