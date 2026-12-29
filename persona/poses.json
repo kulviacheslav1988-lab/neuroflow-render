@@ -1,0 +1,277 @@
+{
+ "note": "smile/праздник — догенерировать позже (free attempts закончились)",
+ "poses": [
+  {
+   "id": "point_up",
+   "file": "poses/point_up.png",
+   "raw": "raw/pose-02.jpg",
+   "meaning": "указывает вверх · «смотри сюда», объясняю, главное",
+   "points": "up",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    42,
+    540,
+    720
+   ]
+  },
+  {
+   "id": "point_up_wide",
+   "file": "poses/point_up_wide.png",
+   "raw": "raw/pose-03.jpg",
+   "meaning": "указывает вверх (шире кадр) · анонс, главное",
+   "points": "up",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    1,
+    27,
+    540,
+    720
+   ]
+  },
+  {
+   "id": "point_right",
+   "file": "poses/point_right.png",
+   "raw": "raw/pose-04.jpg",
+   "meaning": "указывает вправо · текст справа от фигуры",
+   "points": "right",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    58,
+    505,
+    720
+   ]
+  },
+  {
+   "id": "point_right_alt",
+   "file": "poses/point_right_alt.png",
+   "raw": "raw/pose-05.jpg",
+   "meaning": "указывает вправо (вариант) · текст справа",
+   "points": "right",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    62,
+    492,
+    720
+   ]
+  },
+  {
+   "id": "point_left",
+   "file": "poses/point_left.png",
+   "raw": "raw/pose-06.jpg",
+   "meaning": "указывает влево · текст слева от фигуры",
+   "points": "left",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    27,
+    55,
+    540,
+    720
+   ]
+  },
+  {
+   "id": "palm_forward",
+   "file": "poses/palm_forward.png",
+   "raw": "raw/pose-07.jpg",
+   "meaning": "ладонь вперёд · «стоп», внимание, ошибка",
+   "points": "forward",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    52,
+    503,
+    720
+   ]
+  },
+  {
+   "id": "palm_forward_close",
+   "file": "poses/palm_forward_close.png",
+   "raw": "raw/pose-08.jpg",
+   "meaning": "ладонь вперёд (крупнее) · «стоп», предупреждение",
+   "points": "forward",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    52,
+    512,
+    720
+   ]
+  },
+  {
+   "id": "present_right",
+   "file": "poses/present_right.png",
+   "raw": "raw/pose-09.jpg",
+   "meaning": "открытая ладонь вправо · «вот это», список, подарок",
+   "points": "right",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    61,
+    528,
+    720
+   ]
+  },
+  {
+   "id": "thinking",
+   "file": "poses/thinking.png",
+   "raw": "raw/pose-10.jpg",
+   "meaning": "рука у подбородка, руки скрещены · вопрос, разбор, «подумай»",
+   "points": "none",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    17,
+    31,
+    540,
+    720
+   ]
+  },
+  {
+   "id": "laptop_show",
+   "file": "poses/laptop_show.png",
+   "raw": "raw/pose-11.jpg",
+   "meaning": "держит ноутбук, ладонь раскрыта · система, кейс, обучение",
+   "points": "right",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    50,
+    526,
+    720
+   ]
+  },
+  {
+   "id": "laptop_point",
+   "file": "poses/laptop_point.png",
+   "raw": "raw/pose-12.jpg",
+   "meaning": "указывает на ноутбук · кейс, автоматизация",
+   "points": "right",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    27,
+    540,
+    720
+   ]
+  },
+  {
+   "id": "phone_point",
+   "file": "poses/phone_point.png",
+   "raw": "raw/pose-13.jpg",
+   "meaning": "держит телефон и указывает на него · продукт, гайд",
+   "points": "right",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    27,
+    540,
+    720
+   ]
+  },
+  {
+   "id": "fist",
+   "file": "poses/fist.png",
+   "raw": "raw/pose-14.jpg",
+   "meaning": "поднятый кулак · успех, победа, «я сделал»",
+   "points": "up",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    2,
+    28,
+    540,
+    720
+   ]
+  },
+  {
+   "id": "thumbs_up",
+   "file": "poses/thumbs_up.png",
+   "raw": "raw/pose-15.jpg",
+   "meaning": "палец вверх · лайфхак, «работает», согласие",
+   "points": "none",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    32,
+    540,
+    720
+   ]
+  },
+  {
+   "id": "surprised",
+   "file": "poses/surprised.png",
+   "raw": "raw/pose-16.jpg",
+   "meaning": "обе ладони вверх, удивление · новость, неожиданная цифра",
+   "points": "none",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    0,
+    31,
+    540,
+    720
+   ]
+  },
+  {
+   "id": "surprised_cheek",
+   "file": "poses/surprised_cheek.png",
+   "raw": "raw/pose-17.jpg",
+   "meaning": "рука у щеки, удивление · новость, вопрос",
+   "points": "none",
+   "size": [
+    540,
+    720
+   ],
+   "bbox": [
+    8,
+    27,
+    540,
+    720
+   ]
+  }
+ ]
+}
