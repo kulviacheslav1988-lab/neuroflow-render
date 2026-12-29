@@ -16,7 +16,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from card_render import render_card, POSES, TEMPLATES, THEMES
 
-POSES_TXT = (HERE.parent / "assets" / "persona" / "poses.json").read_text(encoding="utf-8")
+POSES_TXT = ((HERE / "persona" / "poses.json") if (HERE / "persona" / "poses.json").exists() else (HERE.parent / "assets" / "persona" / "poses.json")).read_text(encoding="utf-8")
 
 def strip_html(s):
     s = re.sub(r"<br\s*/?>", "\n", str(s or ""))
